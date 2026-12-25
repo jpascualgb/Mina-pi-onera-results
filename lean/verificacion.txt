@@ -1,0 +1,47 @@
+lean --version exit 0 Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+
+Base.lean 2b5cbe725403303fc67f8bf0acee858d4922bbad8290e6314014b76db81dbfad
+lean -j2 -DwarningAsError=true -o Base.olean Base.lean exit 0 
+Blocks.lean 15e88d52b1f4bc3ae763203c70f4c02e53d51cbdd74f3565a7cde1baf846dd30
+lean -j2 -DwarningAsError=true -o Blocks.olean Blocks.lean exit 0 
+Bounds.lean f96529dc2c9e04ebf9869604da038af00da62c2134c02ff1d55328bd1db808fd
+lean -j2 -DwarningAsError=true -o Bounds.olean Bounds.lean exit 0 
+Context.lean cc301faf73d15cfb16798004fce88cace774d17d32b0c6af014d2971b996ff2c
+lean -j2 -DwarningAsError=true -o Context.olean Context.lean exit 0 
+Pairs.lean d6e7ee8dbd046d283800f24cddcd2d066dbcb6a1e416e913b1515dd3b32b9266
+lean -j2 -DwarningAsError=true -o Pairs.olean Pairs.lean exit 0 'Mine.Source.everyPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Local.lean 5624d34a85e3c1f455bbf1385f8aef9ad5352202bab2e7e64fb212882f6f7bc5
+lean -j2 -DwarningAsError=true -o Local.olean Local.lean exit 0 'Mine.Source.localProof' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Global.lean 99f64dedcdd0dcd81f9d0efbe7a7c5dc017c2656f58df278dcd115604e6d2495
+lean -j2 -DwarningAsError=true -o Global.olean Global.lean exit 0 'Mine.twoRegular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mine.Source.globalProof' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Theorems.lean c25df5279c6be5eaa81e54bdecb806925f630b1ad0981d884a50c597d9ac54e8
+lean -j2 -DwarningAsError=true -o Theorems.olean Theorems.lean exit 0 'Mine.noLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mine.noGlobal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Edit.lean 70ea553d94213bb0a776b4811fa77e41151c968382c6042523dfdaf7688d3610
+lean -j2 -DwarningAsError=true -o Edit.olean Edit.lean exit 0 
+Charge.lean 67ecaa23032b088aaea9edd86d1094ee4b1b55306f6246a322843a2ec7f4cbf5
+lean -j2 -DwarningAsError=true -o Charge.olean Charge.lean exit 0 
+Parity.lean de092124cbb6db5abe24a12f99cef992eb105522115d528e4da832ec2ab9d06a
+lean -j2 -DwarningAsError=true -o Parity.olean Parity.lean exit 0 
+Bound.lean 7b45e2d463d7f0204928e2c68affa5d3a07b9f73701db6da3323049e4e466efc
+lean -j2 -DwarningAsError=true -o Bound.olean Bound.lean exit 0 'Mine.deletionBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mine.minimumDeletions' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+leanexport Bound -- Mine.deletionBound exit 0 
+SHA256 certificado 5ad9fa98a63f57df3c145f3b4e0e088e6c856b6edd8cdc2380267462d2f8a204 bytes 9222250
+leanchecker --from-export certificado.ndjson exit 0 Lean default kernel accepts the solution
+
+leanchecker-paranoid --from-export certificado.ndjson exit 0 Lean default kernel accepts the solution
+
+leanexport Bound -- Mine.minimumDeletions exit 0 
+SHA256 certificado 5bf444b4e53bf90c7e7a3d052c9c2df0aab0c800d6f366e9acc3e619cd7ee6a9 bytes 9273642
+leanchecker --from-export certificado.ndjson exit 0 Lean default kernel accepts the solution
+
+leanchecker-paranoid --from-export certificado.ndjson exit 0 Lean default kernel accepts the solution
+
+OK · dos certificados comprobados
