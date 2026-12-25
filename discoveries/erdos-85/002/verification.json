@@ -1,0 +1,39 @@
+{
+  "problem": 85,
+  "note": "002",
+  "date": "2026-12-25",
+  "scope": "partial_bound",
+  "lean": "4.35.0",
+  "certificates": {
+    "Mine.threeDeletions": "f8bcb7f86a3913754fad425fcada74066cb355b4c6273f10b3c4b3ddcbfde885"
+  },
+  "sha256": {
+    "discoveries/erdos-85/002/lean/Base.lean": "2b5cbe725403303fc67f8bf0acee858d4922bbad8290e6314014b76db81dbfad",
+    "discoveries/erdos-85/002/lean/Blocks.lean": "15e88d52b1f4bc3ae763203c70f4c02e53d51cbdd74f3565a7cde1baf846dd30",
+    "discoveries/erdos-85/002/lean/Bound.lean": "7b45e2d463d7f0204928e2c68affa5d3a07b9f73701db6da3323049e4e466efc",
+    "discoveries/erdos-85/002/lean/Bounds.lean": "f96529dc2c9e04ebf9869604da038af00da62c2134c02ff1d55328bd1db808fd",
+    "discoveries/erdos-85/002/lean/Capacity.lean": "12c0009b89c02820845f7f553fae5e31a4983fec32ce6d7d7f1e1d409bb63bfe",
+    "discoveries/erdos-85/002/lean/Charge.lean": "67ecaa23032b088aaea9edd86d1094ee4b1b55306f6246a322843a2ec7f4cbf5",
+    "discoveries/erdos-85/002/lean/Context.lean": "cc301faf73d15cfb16798004fce88cace774d17d32b0c6af014d2971b996ff2c",
+    "discoveries/erdos-85/002/lean/Costs.lean": "a178e86315ba9ea120b201d3a91dd9b717e94e399b61918db59bee62d306e17c",
+    "discoveries/erdos-85/002/lean/Edit.lean": "70ea553d94213bb0a776b4811fa77e41151c968382c6042523dfdaf7688d3610",
+    "discoveries/erdos-85/002/lean/Global.lean": "99f64dedcdd0dcd81f9d0efbe7a7c5dc017c2656f58df278dcd115604e6d2495",
+    "discoveries/erdos-85/002/lean/Local.lean": "5624d34a85e3c1f455bbf1385f8aef9ad5352202bab2e7e64fb212882f6f7bc5",
+    "discoveries/erdos-85/002/lean/Match.lean": "7b2ff9292409bb88df9637178600648ef8b8966eee7a8f2412ca439a2af4cdf2",
+    "discoveries/erdos-85/002/lean/Pairs.lean": "d6e7ee8dbd046d283800f24cddcd2d066dbcb6a1e416e913b1515dd3b32b9266",
+    "discoveries/erdos-85/002/lean/Parity.lean": "de092124cbb6db5abe24a12f99cef992eb105522115d528e4da832ec2ab9d06a",
+    "discoveries/erdos-85/002/lean/SumPay.lean": "ad900d52817b45a0b3e1a5ca4746fda03a76c9c325b0ab85fb7a5b97f3a61d64",
+    "discoveries/erdos-85/002/lean/Tag.lean": "7f923b824b01049701a2114632519ee4a5a2a62483f81e6f7b4ef0a1fd4d336b",
+    "discoveries/erdos-85/002/lean/Theorems.lean": "c25df5279c6be5eaa81e54bdecb806925f630b1ad0981d884a50c597d9ac54e8",
+    "discoveries/erdos-85/002/lean/Three.lean": "f5bd4307106079a38985374c50a2aae54a9834e93078661bf4928ad5c42c7e96",
+    "discoveries/erdos-85/002/lean/Unpaid.lean": "3f7d4078e78936eaaf4210d5c1dc215a13e5ee6850519de223f51e5d862550f6",
+    "discoveries/erdos-85/002/lean/Weights.lean": "9d631d48ece7486cee15a5bb2891f31f60d69ec509ca3c29fa38484d27c05d60",
+    "discoveries/erdos-85/002/paper.en.md": "7e28280edc138643c82fc8e2dfb8e1eb93b9d5ed52286b8462f4f95ff24eb16f",
+    "discoveries/erdos-85/002/paper.es.md": "20b9876c3f5cd1b4aa2f9623a02e15bb7ef741ea7db054a2b7b333cd2b632b0a",
+    "discoveries/erdos-85/002/lean/verificar.py": "7ae3e521a55221b352ae10ddd32d2a276cafc22bf42d296baeece9271b9197a9",
+    "discoveries/erdos-85/002/lean/verificacion.txt": "4aca8f8d2745a2d86547a7fe7723408ea4d4e1f306298d55514924b1c1ea9765"
+  },
+  "originality": "not established",
+  "peer_review": "pending",
+  "reproduction": "clean build, leanchecker + leanchecker-paranoid, shared Lean kernel"
+}

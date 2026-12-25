@@ -10,11 +10,12 @@
 ## Resultados publicados
 
 <!-- stats -->
-1 problema · 1 nota parcial · 2 teoremas principales comprobados · 0 soluciones completas
+1 problema · 2 notas parciales · 3 teoremas principales comprobados · 0 soluciones completas
 <!-- /stats -->
 
 | Fecha | Problema | Nota | Alcance |
 |---|---|---|---|
+| 2026-12-25 | [Erdős 85](https://www.erdosproblems.com/85) | [002 · Al menos tres eliminaciones adicionales en el caso de 81 vértices](discoveries/erdos-85/002/paper.es.md) | Parcial |
 | 2026-12-25 | [Erdős 85](https://www.erdosproblems.com/85) | [001 · Cota de eliminación de aristas](discoveries/erdos-85/001/paper.es.md) | Condicional · problema abierto |
 
 

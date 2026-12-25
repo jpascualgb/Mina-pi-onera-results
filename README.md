@@ -10,11 +10,12 @@ How many edges must we remove to repair a graph after deleting a vertex? In the 
 ## Published results
 
 <!-- stats -->
-1 problem · 1 partial note · 2 checked main theorems · 0 full solutions
+1 problem · 2 partial notes · 3 checked main theorems · 0 full solutions
 <!-- /stats -->
 
 | Date | Problem | Note | Scope |
 |---|---|---|---|
+| 2026-12-25 | [Erdős 85](https://www.erdosproblems.com/85) | [002 · At least three additional deletions in the 81-vertex case](discoveries/erdos-85/002/paper.en.md) | Partial |
 | 2026-12-25 | [Erdős 85](https://www.erdosproblems.com/85) | [001 · Edge-deletion bound](discoveries/erdos-85/001/paper.en.md) | Conditional · problem open |
 
 
