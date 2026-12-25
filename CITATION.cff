@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the specific note and its commit. Cite la nota concreta y su versión."
+title: "Mina π-onera — Mathematical results / Resultados matemáticos"
+authors:
+  - name: "Pascual · Mina π-onera"
+type: software
+repository-code: "https://github.com/jpascualgb/Mina-pi-onera-results"
+url: "https://github.com/jpascualgb/Mina-pi-onera-results"
+

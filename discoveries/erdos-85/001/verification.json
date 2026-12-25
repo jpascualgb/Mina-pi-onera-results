@@ -1,0 +1,32 @@
+{
+  "problem": 85,
+  "note": "001",
+  "date": "2026-12-25",
+  "scope": "partial_bound",
+  "lean": "4.35.0",
+  "certificates": {
+    "Mine.deletionBound": "5ad9fa98a63f57df3c145f3b4e0e088e6c856b6edd8cdc2380267462d2f8a204",
+    "Mine.minimumDeletions": "5bf444b4e53bf90c7e7a3d052c9c2df0aab0c800d6f366e9acc3e619cd7ee6a9"
+  },
+  "sha256": {
+    "lean/Base.lean": "2b5cbe725403303fc67f8bf0acee858d4922bbad8290e6314014b76db81dbfad",
+    "lean/Blocks.lean": "15e88d52b1f4bc3ae763203c70f4c02e53d51cbdd74f3565a7cde1baf846dd30",
+    "lean/Bound.lean": "7b45e2d463d7f0204928e2c68affa5d3a07b9f73701db6da3323049e4e466efc",
+    "lean/Bounds.lean": "f96529dc2c9e04ebf9869604da038af00da62c2134c02ff1d55328bd1db808fd",
+    "lean/Charge.lean": "67ecaa23032b088aaea9edd86d1094ee4b1b55306f6246a322843a2ec7f4cbf5",
+    "lean/Context.lean": "cc301faf73d15cfb16798004fce88cace774d17d32b0c6af014d2971b996ff2c",
+    "lean/Edit.lean": "70ea553d94213bb0a776b4811fa77e41151c968382c6042523dfdaf7688d3610",
+    "lean/Global.lean": "99f64dedcdd0dcd81f9d0efbe7a7c5dc017c2656f58df278dcd115604e6d2495",
+    "lean/Local.lean": "5624d34a85e3c1f455bbf1385f8aef9ad5352202bab2e7e64fb212882f6f7bc5",
+    "lean/Pairs.lean": "d6e7ee8dbd046d283800f24cddcd2d066dbcb6a1e416e913b1515dd3b32b9266",
+    "lean/Parity.lean": "de092124cbb6db5abe24a12f99cef992eb105522115d528e4da832ec2ab9d06a",
+    "lean/Theorems.lean": "c25df5279c6be5eaa81e54bdecb806925f630b1ad0981d884a50c597d9ac54e8",
+    "discoveries/erdos-85/001/paper.en.md": "27a3706434bd5316fe786dfec7548e8fb9d5e6fa6bc2b64ced4cb75d77d94f22",
+    "discoveries/erdos-85/001/paper.es.md": "8b2f92537a3cf72f86816efce3a8d0e3a8a58857844fbc5658f33d33be3b4156",
+    "lean/verificar.py": "4defd4f4a0fca93b0c0f7136bfa3ac0d7e4d1e07a4f571e1941ff63dfcd12dd5",
+    "lean/verificacion.txt": "518117b84bcf7293b9475fe726c3d59fa3fae129196bf36d30cac03a1602a2b3"
+  },
+  "originality": "not established",
+  "peer_review": "pending",
+  "reproduction": "clean build, leanchecker + leanchecker-paranoid, shared Lean kernel"
+}
