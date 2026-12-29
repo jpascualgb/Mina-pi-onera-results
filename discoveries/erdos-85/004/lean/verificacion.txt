@@ -1,0 +1,100 @@
+lean --version exit 0 Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+
+Base.lean 2b5cbe725403303fc67f8bf0acee858d4922bbad8290e6314014b76db81dbfad
+lean -j2 -DwarningAsError=true -o Base.olean Base.lean exit 0 
+Blocks.lean 15e88d52b1f4bc3ae763203c70f4c02e53d51cbdd74f3565a7cde1baf846dd30
+lean -j2 -DwarningAsError=true -o Blocks.olean Blocks.lean exit 0 
+Bounds.lean f96529dc2c9e04ebf9869604da038af00da62c2134c02ff1d55328bd1db808fd
+lean -j2 -DwarningAsError=true -o Bounds.olean Bounds.lean exit 0 
+Context.lean cc301faf73d15cfb16798004fce88cace774d17d32b0c6af014d2971b996ff2c
+lean -j2 -DwarningAsError=true -o Context.olean Context.lean exit 0 
+Local.lean 5624d34a85e3c1f455bbf1385f8aef9ad5352202bab2e7e64fb212882f6f7bc5
+lean -j2 -DwarningAsError=true -o Local.olean Local.lean exit 0 'Mine.Source.localProof' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Global.lean 99f64dedcdd0dcd81f9d0efbe7a7c5dc017c2656f58df278dcd115604e6d2495
+lean -j2 -DwarningAsError=true -o Global.olean Global.lean exit 0 'Mine.twoRegular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mine.Source.globalProof' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Theorems.lean c25df5279c6be5eaa81e54bdecb806925f630b1ad0981d884a50c597d9ac54e8
+lean -j2 -DwarningAsError=true -o Theorems.olean Theorems.lean exit 0 'Mine.noLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mine.noGlobal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Pairs.lean d6e7ee8dbd046d283800f24cddcd2d066dbcb6a1e416e913b1515dd3b32b9266
+lean -j2 -DwarningAsError=true -o Pairs.olean Pairs.lean exit 0 'Mine.Source.everyPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Edit.lean 70ea553d94213bb0a776b4811fa77e41151c968382c6042523dfdaf7688d3610
+lean -j2 -DwarningAsError=true -o Edit.olean Edit.lean exit 0 
+Charge.lean 67ecaa23032b088aaea9edd86d1094ee4b1b55306f6246a322843a2ec7f4cbf5
+lean -j2 -DwarningAsError=true -o Charge.olean Charge.lean exit 0 
+Parity.lean de092124cbb6db5abe24a12f99cef992eb105522115d528e4da832ec2ab9d06a
+lean -j2 -DwarningAsError=true -o Parity.olean Parity.lean exit 0 
+Bound.lean 7b45e2d463d7f0204928e2c68affa5d3a07b9f73701db6da3323049e4e466efc
+lean -j2 -DwarningAsError=true -o Bound.olean Bound.lean exit 0 'Mine.deletionBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mine.minimumDeletions' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Weights.lean 9d631d48ece7486cee15a5bb2891f31f60d69ec509ca3c29fa38484d27c05d60
+lean -j2 -DwarningAsError=true -o Weights.olean Weights.lean exit 0 
+Costs.lean a178e86315ba9ea120b201d3a91dd9b717e94e399b61918db59bee62d306e17c
+lean -j2 -DwarningAsError=true -o Costs.olean Costs.lean exit 0 
+Capacity.lean 12c0009b89c02820845f7f553fae5e31a4983fec32ce6d7d7f1e1d409bb63bfe
+lean -j2 -DwarningAsError=true -o Capacity.olean Capacity.lean exit 0 
+Match.lean 7b2ff9292409bb88df9637178600648ef8b8966eee7a8f2412ca439a2af4cdf2
+lean -j2 -DwarningAsError=true -o Match.olean Match.lean exit 0 
+Tag.lean 7f923b824b01049701a2114632519ee4a5a2a62483f81e6f7b4ef0a1fd4d336b
+lean -j2 -DwarningAsError=true -o Tag.olean Tag.lean exit 0 
+Unpaid.lean 3f7d4078e78936eaaf4210d5c1dc215a13e5ee6850519de223f51e5d862550f6
+lean -j2 -DwarningAsError=true -o Unpaid.olean Unpaid.lean exit 0 
+SumPay.lean ad900d52817b45a0b3e1a5ca4746fda03a76c9c325b0ab85fb7a5b97f3a61d64
+lean -j2 -DwarningAsError=true -o SumPay.olean SumPay.lean exit 0 
+Three.lean f5bd4307106079a38985374c50a2aae54a9834e93078661bf4928ad5c42c7e96
+lean -j2 -DwarningAsError=true -o Three.olean Three.lean exit 0 'Mine.threeDeletions' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Pairs3.lean 64c42b8ab2294456523d25620f227c8d8144f20ee98cf40752262a26b12db893
+lean -j2 -DwarningAsError=true -o Pairs3.olean Pairs3.lean exit 0 'Mine.Source.matchingThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mine.residualThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Arithmetic.lean b2b596d6816d472f19d3d2b727dc88595d3220a5cd91cf2bcd5a7e144571cf61
+lean -j2 -DwarningAsError=true -o Arithmetic.olean Arithmetic.lean exit 0 'Mine.zeroCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Zeros.lean 4bc280909221e26e3383e0a71098a70526cb1a1852d49456f2ced42c442bbd5d
+lean -j2 -DwarningAsError=true -o Zeros.olean Zeros.lean exit 0 'Mine.residualZeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Parity85.lean 812fe9af58eec1b3d6b82cd96a50df7283ae76216ceaee02e85e508646f13f64
+lean -j2 -DwarningAsError=true -o Parity85.olean Parity85.lean exit 0 'Mine.saturation85' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Budget85.lean ab84b2db3f9311e2a3ad4549acdd57a3ee1842283a3f9fc988ee32dabdc724c9
+lean -j2 -DwarningAsError=true -o Budget85.olean Budget85.lean exit 0 'Mine.parityFromGraph85' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Paths02.lean 0a99195dac4950b99bbd14d0ab6f009496722b2991b8417cc889766ca0eb78a2
+lean -j2 -DwarningAsError=true -o Paths02.olean Paths02.lean exit 0 'Mine.paths02' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BoundP.lean 479d5dfea375d10a86837ad3bc72e28507d80fb3ec21702dac87fd338823092f
+lean -j2 -DwarningAsError=true -o BoundP.olean BoundP.lean exit 0 'Mine.budgetP04' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Case03.lean a1e15a1ca7cfff339e3cc99d7118b67c15d412f333cff84dde44c0580490ed2e
+lean -j2 -DwarningAsError=true -o Case03.olean Case03.lean exit 0 'Mine.case03' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+B06Arithmetic.lean 6450636d16420af692c121c3f62de0f6f3da3154ac01ea30776f71a8b8730dd6
+lean -j2 -DwarningAsError=true -o B06Arithmetic.olean B06Arithmetic.lean exit 0 
+ChargeParity06.lean 96e3ca7fb72cb33780f1a81b58a17d52ea5d1697bb74f45f21022ba841485ce5
+lean -j2 -DwarningAsError=true -o ChargeParity06.olean ChargeParity06.lean exit 0 'Mine.chargeParity06' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+GraphInputs06.lean a2446e213c005fb83f76e9b227fed6b46b83bf7058ea667f0a64bd6beda84ada
+lean -j2 -DwarningAsError=true -o GraphInputs06.olean GraphInputs06.lean exit 0 'Mine.graphInputs06' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BridgeFinal06.lean c29132d072ddc4dd33460dc85fa497f6896d528c6e14b71f4704f4a43e018977
+lean -j2 -DwarningAsError=true -o BridgeFinal06.olean BridgeFinal06.lean exit 0 'Mine.threeInputs06' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mine.twoCases06' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Endpoint07.lean 354cf070b2aaef33fd162ff97723373fd64dd2d23b8e15d2da62c90e7d1af4d6
+lean -j2 -DwarningAsError=true -o Endpoint07.olean Endpoint07.lean exit 0 
+Four07.lean ba352a804a7f6a90410730080d1234c0028f261920f589e12a1423c8a8a91813
+lean -j2 -DwarningAsError=true -o Four07.olean Four07.lean exit 0 'Mine.fourDeletions' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+leanexport Four07 -- Mine.fourDeletions exit 0 
+SHA256 certificado 14f33f009e45b2b331a3173cddf5258eec51c6a7909d33c1dfc01faa04891674 bytes 21756365
+leanchecker --from-export certificado.ndjson exit 0 Lean default kernel accepts the solution
+
+leanchecker-paranoid --from-export certificado.ndjson exit 0 Lean default kernel accepts the solution
+
+OK · certificados comprobados
