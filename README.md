@@ -3,18 +3,19 @@
 **English** · [Español](README.es.md)  
 **Pascual · Mina π-onera**  /  AI-assisted mathematical research
 
-How many edges must we remove to repair a graph after deleting a vertex? In the 81-vertex case we study, **at least two additional deletions** are necessary if both the starting graph and the repair exist.
+How many edges must we remove to repair a graph after deleting a vertex? In the 81-vertex case we study, **at least five additional deletions** are necessary if both the starting graph and the repair exist.
 
-[Read the proof](discoveries/erdos-85/001/paper.en.md) · [Lean](lean/Bound.lean) · [Verification log](lean/verificacion.txt)
+[Read the proof](discoveries/erdos-85/005/paper.en.md) · [Lean](discoveries/erdos-85/005/lean/BridgeEightZ.lean) · [Verification log](discoveries/erdos-85/005/verification.json)
 
 ## Published results
 
 <!-- stats -->
-1 problem · 4 partial notes · 5 checked main theorems · 0 full solutions
+1 problem · 5 partial notes · 6 checked main theorems · 0 full solutions
 <!-- /stats -->
 
 | Date | Problem | Note | Scope |
 |---|---|---|---|
+| 2026-12-30 | [Erdős 85](https://www.erdosproblems.com/85) | [005 · At least five additional edge deletions are necessary in the 81-vertex repair problem](discoveries/erdos-85/005/paper.en.md) | Partial |
 | 2026-12-29 | [Erdős 85](https://www.erdosproblems.com/85) | [004 · At least four additional edge deletions are necessary in the 81-vertex repair problem](discoveries/erdos-85/004/paper.en.md) | Partial |
 | 2026-12-27 | [Erdős 85](https://www.erdosproblems.com/85) | [003 · An impossible neighborhood pattern after deleting a vertex from an 81-vertex graph](discoveries/erdos-85/003/paper.en.md) | Partial |
 | 2026-12-25 | [Erdős 85](https://www.erdosproblems.com/85) | [002 · At least three additional deletions in the 81-vertex case](discoveries/erdos-85/002/paper.en.md) | Partial |

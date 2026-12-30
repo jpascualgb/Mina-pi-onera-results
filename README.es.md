@@ -3,18 +3,19 @@
 [English](README.md) · **Español**  
 **Pascual · Mina π-onera**  /  Investigación matemática asistida por IA
 
-¿Cuántas aristas habría que eliminar para reparar un grafo después de quitar un vértice? Para el caso de 81 vértices que estudiamos, demostramos que hacen falta **al menos dos eliminaciones adicionales**, si existen tanto el grafo inicial como la reparación.
+¿Cuántas aristas habría que eliminar para reparar un grafo después de quitar un vértice? Para el caso de 81 vértices que estudiamos, demostramos que hacen falta **al menos cinco eliminaciones adicionales**, si existen tanto el grafo inicial como la reparación.
 
-[Leer la demostración](discoveries/erdos-85/001/paper.es.md) · [Lean](lean/Bound.lean) · [Registro de verificación](lean/verificacion.txt)
+[Leer la demostración](discoveries/erdos-85/005/paper.es.md) · [Lean](discoveries/erdos-85/005/lean/BridgeEightZ.lean) · [Registro de verificación](discoveries/erdos-85/005/verification.json)
 
 ## Resultados publicados
 
 <!-- stats -->
-1 problema · 4 notas parciales · 5 teoremas principales comprobados · 0 soluciones completas
+1 problema · 5 notas parciales · 6 teoremas principales comprobados · 0 soluciones completas
 <!-- /stats -->
 
 | Fecha | Problema | Nota | Alcance |
 |---|---|---|---|
+| 2026-12-30 | [Erdős 85](https://www.erdosproblems.com/85) | [005 · Al menos cinco eliminaciones adicionales para reparar un grafo de 81 vértices](discoveries/erdos-85/005/paper.es.md) | Parcial |
 | 2026-12-29 | [Erdős 85](https://www.erdosproblems.com/85) | [004 · Al menos cuatro eliminaciones adicionales para reparar un grafo de 81 vértices](discoveries/erdos-85/004/paper.es.md) | Parcial |
 | 2026-12-27 | [Erdős 85](https://www.erdosproblems.com/85) | [003 · Una distribución imposible tras eliminar un vértice de un grafo de 81 vértices](discoveries/erdos-85/003/paper.es.md) | Parcial |
 | 2026-12-25 | [Erdős 85](https://www.erdosproblems.com/85) | [002 · Al menos tres eliminaciones adicionales en el caso de 81 vértices](discoveries/erdos-85/002/paper.es.md) | Parcial |
